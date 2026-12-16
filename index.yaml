@@ -2,6 +2,23 @@ apiVersion: v1
 entries:
   collate-ai-proxy:
   - apiVersion: v2
+    appVersion: 2.1.2
+    created: "2026-12-16T12:44:28.887785973Z"
+    description: Helm chart for deploying the Collate AI Proxy
+    digest: 33d7b46baf1a082ccd44adee4bf36a60862107b9548da6c4ba62cd363333d977
+    home: https://github.com/open-metadata/collate-ai-proxy-helm-chart
+    keywords:
+    - collate
+    - openmetadata
+    - collate-ai-proxy
+    name: collate-ai-proxy
+    sources:
+    - https://github.com/open-metadata/collate-ai-proxy-helm-chart
+    type: application
+    urls:
+    - https://github.com/open-metadata/collate-ai-proxy-helm-chart/releases/download/collate-ai-proxy-2.1.2/collate-ai-proxy-2.1.2.tgz
+    version: 2.1.2
+  - apiVersion: v2
     appVersion: 2.1.1
     created: "2026-11-25T07:20:58.232810385Z"
     description: Helm chart for deploying the Collate AI Proxy
@@ -426,4 +443,4 @@ entries:
     urls:
     - https://github.com/open-metadata/collate-ai-proxy-helm-chart/releases/download/collate-ai-proxy-0.0.1/collate-ai-proxy-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-11T10:58:30.493368092Z"
+generated: "2026-12-16T12:44:28.888156596Z"
